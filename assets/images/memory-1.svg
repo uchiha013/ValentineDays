@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Birthday Memory One</title>
+  <desc id="desc">Soft pink illustration with hearts and ribbon.</desc>
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9f5"/>
+      <stop offset="100%" stop-color="#ffcce4"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8fc"/>
+      <stop offset="100%" stop-color="#ffe3f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg1)"/>
+  <circle cx="190" cy="220" r="120" fill="#ffd7ea" opacity="0.75"/>
+  <circle cx="920" cy="870" r="150" fill="#ffc3de" opacity="0.55"/>
+  <rect x="170" y="185" width="740" height="710" rx="48" fill="url(#card1)"/>
+  <path d="M320 415 C320 340 410 330 445 390 C480 330 570 340 570 415 C570 505 445 585 445 585 C445 585 320 505 320 415Z" fill="#f47fb3"/>
+  <path d="M615 470 C615 425 670 415 695 453 C720 415 775 425 775 470 C775 525 695 586 695 586 C695 586 615 525 615 470Z" fill="#f8a2c6"/>
+  <rect x="280" y="688" width="520" height="28" rx="14" fill="#f5a6c9"/>
+  <rect x="280" y="734" width="410" height="24" rx="12" fill="#f9bed8"/>
+  <text x="540" y="288" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="54" font-weight="700" fill="#b64f82">Lovely Day</text>
+</svg>

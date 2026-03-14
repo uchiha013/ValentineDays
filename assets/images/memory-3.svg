@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Birthday Memory Three</title>
+  <desc id="desc">Soft pink illustration with gift box and sparkles.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffeef7"/>
+      <stop offset="100%" stop-color="#ffc9e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg3)"/>
+  <rect x="175" y="190" width="730" height="700" rx="50" fill="#fff8fc"/>
+  <rect x="330" y="430" width="420" height="300" rx="26" fill="#f7a2c7"/>
+  <rect x="510" y="430" width="60" height="300" fill="#ef77ae"/>
+  <rect x="330" y="520" width="420" height="48" fill="#ef77ae"/>
+  <path d="M475 430 C430 380 475 320 540 380 C605 320 650 380 605 430" fill="#e566a1"/>
+  <circle cx="360" cy="345" r="12" fill="#f6b6d5"/>
+  <circle cx="760" cy="350" r="14" fill="#f6b6d5"/>
+  <circle cx="420" cy="785" r="10" fill="#f6b6d5"/>
+  <circle cx="675" cy="785" r="10" fill="#f6b6d5"/>
+  <text x="540" y="300" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="54" font-weight="700" fill="#b94e82">Best Wishes</text>
+</svg>

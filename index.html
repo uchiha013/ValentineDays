@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page" id="app">
+    <section class="screen screen-opening is-active" id="opening">
+      <div class="floating-hearts" id="floating-hearts"></div>
+
+      <div class="opening-content">
+        <p class="eyebrow">A little valentine surprise</p>
+        <h1 class="title">
+          Happy Valentine, <span id="birthday-name">[NAME]</span>
+        </h1>
+        <button class="surprise-btn" id="open-surprise" type="button">Open Your Love Note</button>
+      </div>
+    </section>
+
+    <section class="screen screen-message" id="message-screen" aria-hidden="true">
+      <div class="message-wrap">
+        <article class="message-card" id="message-card">
+          <div class="sparkles" id="sparkles"></div>
+          <h2 class="message-heading">For You</h2>
+          <p class="message-text" id="birthday-message">
+            Semoga hari kasih sayangmu dipenuhi cinta yang hangat, tawa yang tulus, dan momen manis yang tak terlupakan.
+          </p>
+        </article>
+
+        <section class="gallery" aria-label="Memories gallery">
+          <figure class="polaroid" data-polaroid>
+            <img id="img-1" src="assets/images/memory-1.svg" alt="Birthday memory 1" />
+            <figcaption>Sweet smile</figcaption>
+          </figure>
+          <figure class="polaroid" data-polaroid>
+            <img id="img-2" src="assets/images/memory-2.svg" alt="Birthday memory 2" />
+            <figcaption>Warm moment</figcaption>
+          </figure>
+          <figure class="polaroid" data-polaroid>
+            <img id="img-3" src="assets/images/memory-3.svg" alt="Birthday memory 3" />
+            <figcaption>Lovely day</figcaption>
+          </figure>
+        </section>
+
+        <div class="dot-grid-section" id="dot-grid-section" aria-hidden="true">
+          <div class="dot-grid" id="dot-grid"></div>
+        </div>
+
+        <footer class="final-message">
+          <h3>Happy Valentine, my favorite person.</h3>
+          <p>From someone who cares about you.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="node_modules/animejs/lib/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

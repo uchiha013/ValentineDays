@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Birthday Memory Two</title>
+  <desc id="desc">Soft pink illustration with balloons.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0f8"/>
+      <stop offset="100%" stop-color="#ffd4e9"/>
+    </linearGradient>
+    <linearGradient id="balloon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f38cbb"/>
+      <stop offset="100%" stop-color="#e36ca6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg2)"/>
+  <rect x="180" y="200" width="720" height="680" rx="52" fill="#fff9fd"/>
+  <ellipse cx="410" cy="460" rx="90" ry="120" fill="url(#balloon)"/>
+  <ellipse cx="560" cy="420" rx="86" ry="114" fill="#f9a6ca"/>
+  <ellipse cx="710" cy="480" rx="92" ry="124" fill="#f7b8d3"/>
+  <line x1="410" y1="575" x2="420" y2="720" stroke="#d787ad" stroke-width="6"/>
+  <line x1="560" y1="534" x2="550" y2="720" stroke="#d787ad" stroke-width="6"/>
+  <line x1="710" y1="604" x2="700" y2="720" stroke="#d787ad" stroke-width="6"/>
+  <path d="M350 760 Q540 820 730 760" stroke="#f4a1c5" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <text x="540" y="312" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="54" font-weight="700" fill="#ba4f83">Sweet Moment</text>
+</svg>
